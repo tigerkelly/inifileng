@@ -258,8 +258,8 @@ No exceptions are thrown for logical failures (not found, duplicate). `IOExcepti
 
 ```bash
 # Compile
-javac -d out src/main/java/com/inifileng/IniFileNg.java \
-             src/test/java/com/inifileng/IniFileNgTest.java
+javac -d out src/inifileng/IniFileNg.java \
+             src/utest/IniFileNgTest.java
 
 # Run
 java -cp out com.inifileng.IniFileNgTest
